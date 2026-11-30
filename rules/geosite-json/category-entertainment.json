@@ -1636,6 +1636,7 @@
         "sndcdn.com",
         "snk-corp.co.jp",
         "snk-corp.info",
+        "snkesports.com",
         "snkplaymore.info",
         "snmc.io",
         "snowmiku.com",
@@ -2167,10 +2168,10 @@
         "zyngapoker.com"
       ],
       "domain_regex": [
+        "^[0-9]+vod-adaptive\\.akamaized\\.net$",
         "^epicgames-download\\d\\.akamaized\\.net$",
         "^ewcdn[0-9]+\\.nowe\\.com$",
         "^hses[1-7]?\\.akamaized\\.net$",
-        "^[0-9]+vod-adaptive\\.akamaized\\.net$",
         "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
         "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
         "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
