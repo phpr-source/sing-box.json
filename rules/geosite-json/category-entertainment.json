@@ -12,6 +12,7 @@
         "alibaba.cdn.steampipe.steamcontent.com",
         "amp-api-edge-lb-cn.itunes-apple.com.akadns.net",
         "amp-api-edge-lb.itunes-apple.com.akadns.net",
+        "amp-api-edge.media.apple.com",
         "amp-api-edge.music.apple.com",
         "amp-api.music.apple.com",
         "amp-api.podcasts.apple.com",
@@ -207,6 +208,7 @@
         "roovza.launches.appsflyersdk.com",
         "roovza.skadsdk.appsflyersdk.com",
         "rtm.tnt-ea.com",
+        "sandbox.itunes.apple.com",
         "scc-hamivideo.cdn.hinet.net",
         "scc.ott.hinet.net",
         "se-edge.itunes.apple.com",
@@ -2170,13 +2172,13 @@
       ],
       "domain_regex": [
         "^[0-9]+vod-adaptive\\.akamaized\\.net$",
-        "^epicgames-download\\d\\.akamaized\\.net$",
-        "^hses[1-7]?\\.akamaized\\.net$",
         "^ewcdn[0-9]+\\.nowe\\.com$",
+        "^hses[1-7]?\\.akamaized\\.net$",
         "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
         "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
         "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
         "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+        "^epicgames-download\\d\\.akamaized\\.net$",
         "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
         "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
       ]
