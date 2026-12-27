@@ -493,8 +493,6 @@
         "www.destinationurl.com",
         "www.gstatic.com",
         "www.pxcc.com",
-        "www.recaptcha-cn.net",
-        "www.recaptcha.net",
         "xp.apple.com",
         "xtratime.qcomgeo2.com",
         "xz.pphimalayanrt.com",
@@ -530,9 +528,7 @@
         "googlevads-cn.com",
         "gstatic-cn.com",
         "id6.me",
-        "qiao-cn.com",
-        "recaptcha-cn.net",
-        "recaptcha.net"
+        "qiao-cn.com"
       ]
     },
     {
@@ -74433,6 +74429,8 @@
         "rebang.today",
         "rebatesme.com",
         "rebo-group.com",
+        "recaptcha-cn.net",
+        "recaptcha.net",
         "rechaos.com",
         "recitymedia.com",
         "reckfeng.com",
