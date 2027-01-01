@@ -500,6 +500,7 @@
         "postgresql.org",
         "postman.com",
         "prd-lender.cdp.internal.unity3d.com",
+        "protobuf.dev",
         "pub.dev",
         "putty.org",
         "pwabuilder.com",
@@ -729,8 +730,8 @@
         "zsh.org"
       ],
       "domain_regex": [
-        "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
-        ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$"
+        ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
+        "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$"
       ]
     }
   ]

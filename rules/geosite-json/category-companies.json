@@ -1223,6 +1223,7 @@
         "ads.yandex.ru",
         "ads.youtube.com",
         "adsadvisor.io",
+        "adsbygoogle.com",
         "adsense.com",
         "adsensecustomsearchads.com",
         "adsenseformobileapps.com",
@@ -4579,6 +4580,7 @@
         "googlefiber.com",
         "googlefiber.net",
         "googlefinland.com",
+        "googlegroups.com",
         "googlemail.com",
         "googlemaps.com",
         "googleoptimize-cn.com",
@@ -8586,9 +8588,9 @@
         "zukunftswerkstatt.de"
       ],
       "domain_regex": [
-        "^ewcdn[0-9]+\\.nowe\\.com$",
         "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
         ".+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$",
+        "^ewcdn[0-9]+\\.nowe\\.com$",
         "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
         "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
         ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
