@@ -730,8 +730,8 @@
         "zsh.org"
       ],
       "domain_regex": [
-        ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
-        "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$"
+        "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+        ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$"
       ]
     }
   ]
